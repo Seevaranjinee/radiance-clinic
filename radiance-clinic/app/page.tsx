@@ -1,4 +1,4 @@
-import Evolution from '@/components/Evolution';
+import Evolution from "../components/Evolution";
 import { MessageCircle, MapPin, Sparkles, Phone } from 'lucide-react';
 
 export default function Home() {
@@ -15,7 +15,7 @@ export default function Home() {
         </a>
       </section>
 
-      {/* Interactive Evolution */}
+      {/* Interactive evolution */}
       <section className="py-32 px-6 bg-slate-50">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-20 items-center">
           <Evolution />
